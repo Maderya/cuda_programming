@@ -1,0 +1,12 @@
+*.c
+.vscode
+appendix_a
+bin
+/common/GL
+/common/cpu_anim.h
+/common/cpu_bitmap.h
+/common/gpu_anim.h
+/common/gl_helper.h
+lib
+.editorconfig
+
